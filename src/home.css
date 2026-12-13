@@ -1,0 +1,46 @@
+.nis-wrap{width:min(1180px,calc(100% - 40px));margin-inline:auto}
+.nis-home{background:#101116;color:#f6f4f0;overflow:hidden}
+.nis-hero{padding:clamp(105px,12vw,155px) 0 58px;display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(24px,6vw,78px);align-items:center}
+.nis-kicker{font-weight:800;letter-spacing:.12em;color:#ffb0a1;text-transform:uppercase;font-size:.88rem}
+.nis-hero h1{font-size:clamp(2.7rem,6.2vw,6rem);line-height:1.02;letter-spacing:-.06em;margin:16px 0 24px;max-width:11.5ch}
+.nis-lead,.nis-copy{color:#c8c8cf;line-height:1.65}
+.nis-lead{font-size:clamp(1.05rem,2.05vw,1.25rem);max-width:44ch}
+.nis-actionbar{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.nis-action{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 19px;border-radius:6px;border:1px solid #60616d;color:#f6f4f0;background:transparent;font:inherit;font-weight:750;text-decoration:none;cursor:pointer;text-align:center}
+.nis-action.primary{background:#ff8b75;color:#20100e;border-color:#ff8b75}.nis-action:hover{filter:brightness(1.14)}
+.nis-hero-art{background:#1f222b;overflow:hidden;border-radius:9px;min-width:0}
+.nis-hero-art img{width:100%;height:clamp(238px,38vw,510px);display:block;object-fit:cover}
+.nis-hero-art figcaption{padding:12px 15px;font-size:.95rem;color:#e6e2e0}
+.nis-band{border-block:1px solid #3b3b46;padding:20px 0;color:#d7d6dc}
+.nis-band .nis-wrap{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-between}.nis-band b{color:#f6f4f0}
+.nis-section{padding:clamp(42px,7vw,88px) 0}
+.nis-section h2,.nis-workflow h2{font-size:clamp(1.8rem,4.2vw,3.35rem);line-height:1.1;letter-spacing:-.035em;margin:10px 0 22px}
+.nis-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.nis-card{background:#1a1b23;border:1px solid #393b46;border-radius:8px;overflow:hidden;display:flex;flex-direction:column}
+.nis-card img{display:block;width:100%;height:clamp(160px,24vw,280px);object-fit:cover}
+.nis-card-content{padding:clamp(18px,3.5vw,32px);height:100%;display:flex;flex-direction:column;align-items:flex-start;gap:12px}
+.nis-card-content h3{font-size:1.5rem;line-height:1.25}.nis-card-content button{margin-top:auto}
+.nis-workflow{background:#20212a;padding:clamp(22px,5vw,60px);border-left:4px solid #ff8b75;margin-bottom:52px}
+.nis-workflow ol{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;padding:0;list-style:none;counter-reset:work}
+.nis-workflow li{background:#15161c;padding:14px 15px;line-height:1.55;color:#d9d8df;counter-increment:work}
+.nis-workflow li::before{content:"0" counter(work);display:block;color:#ffb0a1;font-weight:750}
+.nis-workflow strong{display:block;color:#fff;margin:.2rem 0}
+:is(button,a,input,textarea):focus-visible{outline:2px solid #ffcf90;outline-offset:3px}
+@media(max-width:750px){.nis-hero{grid-template-columns:1fr;padding-bottom:28px}.nis-hero h1{max-width:18ch}.nis-grid,.nis-workflow ol{grid-template-columns:1fr}.nis-band .nis-wrap{justify-content:flex-start}}
+@media(max-width:420px){.nis-wrap{width:calc(100% - 30px)}.nis-actionbar .nis-action{width:100%}.nis-hero h1{font-size:2.55rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}.nis-home *, .wa-fab,.product-card,.service-card{animation:none!important;transition:none!important}}
+.nis-finder{padding:clamp(20px,4vw,42px);background:#20212a;border:1px solid #393b46;border-radius:8px;margin-top:42px}
+.nis-finder h2{font-size:clamp(1.75rem,3.6vw,3rem);line-height:1.15;letter-spacing:-.035em;margin:8px 0 18px}
+.nis-choices{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;border:0;padding:0}
+.nis-choices button[aria-pressed="true"]{background:#ffd0c5;border-color:#ffd0c5;color:#20100e}
+.nis-finder-answer{margin-top:16px;background:#15161c;border-radius:6px;padding:16px;color:#e4e3e8;line-height:1.55}
+.nis-finder-answer h3{font-size:1.4rem}.nis-finder-answer p+p,.nis-finder-answer .nis-action{margin-top:10px}
+.nis-faq details{padding:16px 0;border-top:1px solid #494a55}
+.nis-faq summary{cursor:pointer;font-weight:730;min-height:36px;color:#f6f4f0}.nis-faq details p{max-width:70ch;margin:.4rem 0}
+.nis-mobile-contact{display:none}
+@media(max-width:680px){body{padding-bottom:calc(64px + env(safe-area-inset-bottom))}.nis-mobile-contact{position:fixed;inset:auto 0 0;display:grid;grid-template-columns:1fr 1.15fr;gap:10px;padding:9px 14px calc(9px + env(safe-area-inset-bottom));background:#15161c;border-top:1px solid #555663;z-index:110}.nis-mobile-contact a,.nis-mobile-contact button{display:grid;place-items:center;min-height:44px;padding:6px;border:1px solid #777f90;border-radius:5px;font:inherit;font-weight:750;text-decoration:none;text-align:center;color:#fff;background:#252732}.nis-mobile-contact button{border-color:#ff8b75;background:#ff8b75;color:#20100e}.wa-fab{bottom:calc(78px + env(safe-area-inset-bottom))!important;width:46px!important;height:46px!important;right:14px!important}.offline-note{bottom:calc(68px + env(safe-area-inset-bottom))!important;pointer-events:none}}
+@media(max-width:440px){.nis-choices{grid-template-columns:1fr}}
+.quote-channel-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));margin:12px 0}
+.quote-copy-alt{background:transparent!important;color:#f2f0f0!important;border:1px solid #687082!important}
+.quote-copy-alt:disabled{color:#adb1bc!important}
+@media(max-width:420px){.quote-channel-actions{grid-template-columns:1fr}}
